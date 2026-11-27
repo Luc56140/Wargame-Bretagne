@@ -1,0 +1,844 @@
+[
+ {
+  "id": 1,
+  "ville": "Brest",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   496,
+   649
+  ],
+  "superficie_km2": 451,
+  "voisines": [
+   "Landévennec",
+   "Le Conquet",
+   "Lesneven"
+  ]
+ },
+ {
+  "id": 2,
+  "ville": "Le Conquet",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   295,
+   632
+  ],
+  "superficie_km2": 242,
+  "voisines": [
+   "Brest",
+   "Lesneven"
+  ]
+ },
+ {
+  "id": 3,
+  "ville": "Landévennec",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   636,
+   817
+  ],
+  "superficie_km2": 564,
+  "voisines": [
+   "Brest",
+   "Châteaulin",
+   "Douarnenez",
+   "Lesneven",
+   "Morlaix"
+  ]
+ },
+ {
+  "id": 4,
+  "ville": "Lesneven",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   597,
+   507
+  ],
+  "superficie_km2": 799,
+  "voisines": [
+   "Brest",
+   "Landévennec",
+   "Le Conquet",
+   "Morlaix",
+   "Saint-Pol-de-Léon"
+  ]
+ },
+ {
+  "id": 5,
+  "ville": "Saint-Pol-de-Léon",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   810,
+   402
+  ],
+  "superficie_km2": 311,
+  "voisines": [
+   "Lesneven",
+   "Morlaix"
+  ]
+ },
+ {
+  "id": 6,
+  "ville": "Morlaix",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   991,
+   533
+  ],
+  "superficie_km2": 1146,
+  "voisines": [
+   "Carhaix",
+   "Châteaulin",
+   "Guingamp",
+   "Landévennec",
+   "Lannion",
+   "Lesneven",
+   "Saint-Pol-de-Léon"
+  ]
+ },
+ {
+  "id": 7,
+  "ville": "Lannion",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1230,
+   356
+  ],
+  "superficie_km2": 490,
+  "voisines": [
+   "Guingamp",
+   "La Roche-Derrien",
+   "Morlaix"
+  ]
+ },
+ {
+  "id": 8,
+  "ville": "La Roche-Derrien",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1345,
+   302
+  ],
+  "superficie_km2": 181,
+  "voisines": [
+   "Guingamp",
+   "Lannion",
+   "Tréguier"
+  ]
+ },
+ {
+  "id": 9,
+  "ville": "Tréguier",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1476,
+   235
+  ],
+  "superficie_km2": 422,
+  "voisines": [
+   "Châtelaudren",
+   "Guingamp",
+   "La Roche-Derrien"
+  ]
+ },
+ {
+  "id": 10,
+  "ville": "Guingamp",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1427,
+   536
+  ],
+  "superficie_km2": 895,
+  "voisines": [
+   "Carhaix",
+   "Châtelaudren",
+   "Guémené",
+   "La Roche-Derrien",
+   "Lannion",
+   "Morlaix",
+   "Tréguier"
+  ]
+ },
+ {
+  "id": 11,
+  "ville": "Châtelaudren",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   1608,
+   558
+  ],
+  "superficie_km2": 721,
+  "voisines": [
+   "Guingamp",
+   "Guémené",
+   "Loudéac",
+   "Pontivy",
+   "Saint-Brieuc",
+   "Tréguier"
+  ]
+ },
+ {
+  "id": 12,
+  "ville": "Saint-Brieuc",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1756,
+   609
+  ],
+  "superficie_km2": 488,
+  "voisines": [
+   "Châtelaudren",
+   "Lamballe",
+   "Loudéac",
+   "Moncontour"
+  ]
+ },
+ {
+  "id": 13,
+  "ville": "Lamballe",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1999,
+   530
+  ],
+  "superficie_km2": 590,
+  "voisines": [
+   "Dinan",
+   "Jugon",
+   "Moncontour",
+   "Saint-Brieuc"
+  ]
+ },
+ {
+  "id": 14,
+  "ville": "Jugon",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   2078,
+   697
+  ],
+  "superficie_km2": 406,
+  "voisines": [
+   "Bécherel",
+   "Dinan",
+   "Lamballe",
+   "Moncontour"
+  ]
+ },
+ {
+  "id": 15,
+  "ville": "Moncontour",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1985,
+   851
+  ],
+  "superficie_km2": 713,
+  "voisines": [
+   "Bécherel",
+   "Josselin",
+   "Jugon",
+   "Lamballe",
+   "Loudéac",
+   "Ploërmel",
+   "Saint-Brieuc"
+  ]
+ },
+ {
+  "id": 16,
+  "ville": "Loudéac",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1803,
+   944
+  ],
+  "superficie_km2": 778,
+  "voisines": [
+   "Châtelaudren",
+   "Josselin",
+   "Moncontour",
+   "Pontivy",
+   "Saint-Brieuc"
+  ]
+ },
+ {
+  "id": 17,
+  "ville": "Dinan",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   2257,
+   562
+  ],
+  "superficie_km2": 643,
+  "voisines": [
+   "Bécherel",
+   "Combourg",
+   "Dol",
+   "Jugon",
+   "Lamballe",
+   "Saint-Malo"
+  ]
+ },
+ {
+  "id": 18,
+  "ville": "Combourg",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   2483,
+   683
+  ],
+  "superficie_km2": 389,
+  "voisines": [
+   "Bécherel",
+   "Dinan",
+   "Dol",
+   "Fougères",
+   "Rennes"
+  ]
+ },
+ {
+  "id": 19,
+  "ville": "Bécherel",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2336,
+   867
+  ],
+  "superficie_km2": 943,
+  "voisines": [
+   "Combourg",
+   "Dinan",
+   "Jugon",
+   "Moncontour",
+   "Ploërmel",
+   "Rennes"
+  ]
+ },
+ {
+  "id": 20,
+  "ville": "Saint-Malo",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2403,
+   400
+  ],
+  "superficie_km2": 167,
+  "voisines": [
+   "Dinan",
+   "Dol"
+  ]
+ },
+ {
+  "id": 21,
+  "ville": "Dol",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2753,
+   326
+  ],
+  "superficie_km2": 2063,
+  "voisines": [
+   "Combourg",
+   "Dinan",
+   "Fougères",
+   "Saint-Malo"
+  ]
+ },
+ {
+  "id": 22,
+  "ville": "Rennes",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   2593,
+   1043
+  ],
+  "superficie_km2": 1577,
+  "voisines": [
+   "Bécherel",
+   "Châteaubriant",
+   "Combourg",
+   "Fougeray",
+   "Fougères",
+   "Guipry",
+   "Ploërmel",
+   "Vitré"
+  ]
+ },
+ {
+  "id": 23,
+  "ville": "Fougères",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   3002,
+   536
+  ],
+  "superficie_km2": 2914,
+  "voisines": [
+   "Combourg",
+   "Dol",
+   "Rennes",
+   "Vitré"
+  ]
+ },
+ {
+  "id": 24,
+  "ville": "Vitré",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   3011,
+   1084
+  ],
+  "superficie_km2": 1662,
+  "voisines": [
+   "Châteaubriant",
+   "Fougères",
+   "Rennes"
+  ]
+ },
+ {
+  "id": 25,
+  "ville": "Châteaubriant",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2929,
+   1489
+  ],
+  "superficie_km2": 1885,
+  "voisines": [
+   "Ancenis",
+   "Blain",
+   "Fougeray",
+   "Rennes",
+   "Vitré"
+  ]
+ },
+ {
+  "id": 26,
+  "ville": "Guipry",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2379,
+   1341
+  ],
+  "superficie_km2": 924,
+  "voisines": [
+   "Fougeray",
+   "Ploërmel",
+   "Redon",
+   "Rennes"
+  ]
+ },
+ {
+  "id": 27,
+  "ville": "Redon",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   2229,
+   1577
+  ],
+  "superficie_km2": 907,
+  "voisines": [
+   "Blain",
+   "Fougeray",
+   "Guipry",
+   "Ploërmel",
+   "Pontchâteau",
+   "Vannes"
+  ]
+ },
+ {
+  "id": 28,
+  "ville": "Fougeray",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2618,
+   1469
+  ],
+  "superficie_km2": 905,
+  "voisines": [
+   "Blain",
+   "Châteaubriant",
+   "Guipry",
+   "Redon",
+   "Rennes"
+  ]
+ },
+ {
+  "id": 29,
+  "ville": "Blain",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2510,
+   1806
+  ],
+  "superficie_km2": 981,
+  "voisines": [
+   "Ancenis",
+   "Châteaubriant",
+   "Fougeray",
+   "Nantes",
+   "Pontchâteau",
+   "Redon"
+  ]
+ },
+ {
+  "id": 30,
+  "ville": "Pontchâteau",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   2233,
+   1813
+  ],
+  "superficie_km2": 596,
+  "voisines": [
+   "Blain",
+   "Guérande",
+   "Redon",
+   "Saint-Nazaire",
+   "Vannes"
+  ]
+ },
+ {
+  "id": 31,
+  "ville": "Guérande",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2047,
+   1876
+  ],
+  "superficie_km2": 274,
+  "voisines": [
+   "Batz",
+   "Pontchâteau",
+   "Saint-Nazaire"
+  ]
+ },
+ {
+  "id": 32,
+  "ville": "Batz",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2016,
+   2004
+  ],
+  "superficie_km2": 28,
+  "voisines": [
+   "Guérande",
+   "Saint-Nazaire"
+  ]
+ },
+ {
+  "id": 33,
+  "ville": "Saint-Nazaire",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   2171,
+   2044
+  ],
+  "superficie_km2": 237,
+  "voisines": [
+   "Batz",
+   "Guérande",
+   "Pontchâteau"
+  ]
+ },
+ {
+  "id": 34,
+  "ville": "Ancenis",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   3007,
+   1873
+  ],
+  "superficie_km2": 1739,
+  "voisines": [
+   "Blain",
+   "Châteaubriant",
+   "Clisson",
+   "Nantes"
+  ]
+ },
+ {
+  "id": 35,
+  "ville": "Nantes",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   2541,
+   2141
+  ],
+  "superficie_km2": 2138,
+  "voisines": [
+   "Ancenis",
+   "Blain",
+   "Clisson"
+  ]
+ },
+ {
+  "id": 36,
+  "ville": "Clisson",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   2951,
+   2259
+  ],
+  "superficie_km2": 1417,
+  "voisines": [
+   "Ancenis",
+   "Nantes"
+  ]
+ },
+ {
+  "id": 37,
+  "ville": "Vannes",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   1831,
+   1591
+  ],
+  "superficie_km2": 1092,
+  "voisines": [
+   "Auray",
+   "Josselin",
+   "Ploërmel",
+   "Pontchâteau",
+   "Redon"
+  ]
+ },
+ {
+  "id": 38,
+  "ville": "Auray",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1600,
+   1506
+  ],
+  "superficie_km2": 622,
+  "voisines": [
+   "Hennebont",
+   "Josselin",
+   "Pontivy",
+   "Vannes"
+  ]
+ },
+ {
+  "id": 39,
+  "ville": "Hennebont",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   1416,
+   1381
+  ],
+  "superficie_km2": 703,
+  "voisines": [
+   "Auray",
+   "Guémené",
+   "Le Faouët",
+   "Pontivy",
+   "Quimperlé"
+  ]
+ },
+ {
+  "id": 40,
+  "ville": "Pontivy",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1630,
+   1074
+  ],
+  "superficie_km2": 891,
+  "voisines": [
+   "Auray",
+   "Châtelaudren",
+   "Guémené",
+   "Hennebont",
+   "Josselin",
+   "Loudéac"
+  ]
+ },
+ {
+  "id": 41,
+  "ville": "Guémené",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   1439,
+   1053
+  ],
+  "superficie_km2": 796,
+  "voisines": [
+   "Carhaix",
+   "Châtelaudren",
+   "Guingamp",
+   "Hennebont",
+   "Le Faouët",
+   "Pontivy"
+  ]
+ },
+ {
+  "id": 42,
+  "ville": "Josselin",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   1887,
+   1230
+  ],
+  "superficie_km2": 760,
+  "voisines": [
+   "Auray",
+   "Loudéac",
+   "Moncontour",
+   "Ploërmel",
+   "Pontivy",
+   "Vannes"
+  ]
+ },
+ {
+  "id": 43,
+  "ville": "Ploërmel",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   2123,
+   1232
+  ],
+  "superficie_km2": 1122,
+  "voisines": [
+   "Bécherel",
+   "Guipry",
+   "Josselin",
+   "Moncontour",
+   "Redon",
+   "Rennes",
+   "Vannes"
+  ]
+ },
+ {
+  "id": 44,
+  "ville": "Le Faouët",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   1179,
+   1106
+  ],
+  "superficie_km2": 741,
+  "voisines": [
+   "Carhaix",
+   "Châteaulin",
+   "Concarneau",
+   "Guémené",
+   "Hennebont",
+   "Quimper",
+   "Quimperlé"
+  ]
+ },
+ {
+  "id": 45,
+  "ville": "Quimperlé",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   1177,
+   1321
+  ],
+  "superficie_km2": 495,
+  "voisines": [
+   "Concarneau",
+   "Hennebont",
+   "Le Faouët"
+  ]
+ },
+ {
+  "id": 46,
+  "ville": "Quimper",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   792,
+   1168
+  ],
+  "superficie_km2": 540,
+  "voisines": [
+   "Châteaulin",
+   "Concarneau",
+   "Douarnenez",
+   "Le Faouët",
+   "Penmarch"
+  ]
+ },
+ {
+  "id": 47,
+  "ville": "Châteaulin",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   848,
+   924
+  ],
+  "superficie_km2": 801,
+  "voisines": [
+   "Carhaix",
+   "Douarnenez",
+   "Landévennec",
+   "Le Faouët",
+   "Morlaix",
+   "Quimper"
+  ]
+ },
+ {
+  "id": 48,
+  "ville": "Douarnenez",
+  "camp": "Français/Blésois",
+  "centre_px": [
+   547,
+   1100
+  ],
+  "superficie_km2": 463,
+  "voisines": [
+   "Châteaulin",
+   "Landévennec",
+   "Penmarch",
+   "Quimper"
+  ]
+ },
+ {
+  "id": 49,
+  "ville": "Carhaix",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   1178,
+   805
+  ],
+  "superficie_km2": 1475,
+  "voisines": [
+   "Châteaulin",
+   "Guingamp",
+   "Guémené",
+   "Le Faouët",
+   "Morlaix"
+  ]
+ },
+ {
+  "id": 50,
+  "ville": "Concarneau",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   956,
+   1266
+  ],
+  "superficie_km2": 414,
+  "voisines": [
+   "Le Faouët",
+   "Quimper",
+   "Quimperlé"
+  ]
+ },
+ {
+  "id": 51,
+  "ville": "Penmarch",
+  "camp": "Anglais/Montfortistes",
+  "centre_px": [
+   636,
+   1310
+  ],
+  "superficie_km2": 226,
+  "voisines": [
+   "Douarnenez",
+   "Quimper"
+  ]
+ }
+]
