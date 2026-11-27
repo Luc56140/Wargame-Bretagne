@@ -18,8 +18,10 @@ Carte de wargame zonée de la Bretagne pendant la guerre de Succession de Bretag
 
 ## Camps
 
-- Zones **bleues** : tenues par les Français et les Blésois (29 zones)
-- Zones **roses** : tenues par les Anglais et les Montfortistes (22 zones)
+Style « carte ancienne » : fond parchemin vieilli (grain, taches, vignettage), encres sépia, lavis aquarellés, hachures de côtes, lignes de rhumb, rose des vents, cartouche de titre et cadre décoratif.
+
+- Lavis **bleutés** : zones tenues par les Français et les Blésois (29 zones)
+- Lavis **rosés** : zones tenues par les Anglais et les Montfortistes (22 zones)
 
 ## Géographie
 
