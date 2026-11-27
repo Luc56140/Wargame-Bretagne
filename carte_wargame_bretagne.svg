@@ -9,23 +9,23 @@
   <stop offset="100%" stop-color="#3a2a12" stop-opacity="0.28"/>
 </radialGradient>
 </defs>
-<rect width="3200" height="2400" fill="#c8bb96"/>
-<line x1="250" y1="1560" x2="2850" y2="1560" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="2652" y2="2555" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="2088" y2="3398" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="1245" y2="3962" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="250" y2="4160" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="-745" y2="3962" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="-1588" y2="3398" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="-2152" y2="2555" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="-2350" y2="1560" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="-2152" y2="565" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="-1588" y2="-278" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="-745" y2="-842" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="250" y2="-1040" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="1245" y2="-842" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="2088" y2="-278" stroke="#b3a37c" stroke-width="1.5"/>
-<line x1="250" y1="1560" x2="2652" y2="565" stroke="#b3a37c" stroke-width="1.5"/>
+<rect width="3200" height="2400" fill="#e6dcbb"/>
+<line x1="250" y1="1560" x2="2850" y2="1560" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="2652" y2="2555" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="2088" y2="3398" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="1245" y2="3962" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="250" y2="4160" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="-745" y2="3962" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="-1588" y2="3398" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="-2152" y2="2555" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="-2350" y2="1560" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="-2152" y2="565" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="-1588" y2="-278" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="-745" y2="-842" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="250" y2="-1040" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="1245" y2="-842" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="2088" y2="-278" stroke="#cfc39c" stroke-width="1.5"/>
+<line x1="250" y1="1560" x2="2652" y2="565" stroke="#cfc39c" stroke-width="1.5"/>
 <polygon points="343,509 383,747 457,723 528,680 579,672 628,648 556,695 508,755 508,762 519,761 543,747 548,754 543,762 560,759 583,742 595,746 605,730 610,731 605,746 618,742 713,667" fill="#daa584" stroke="#82673e" stroke-width="2"/>
 <polygon points="69,599 44,584 0,606 0,614 23,611 28,624 18,624 20,631 68,608" fill="#daa584" stroke="#82673e" stroke-width="2"/>
 <polygon points="320,481 320,493 306,484 274,541 267,573 286,591 286,598 268,609 259,641 260,665 274,701 273,713 260,714 263,732 271,750 280,754 319,755 326,749 326,734 330,730 381,746 342,508" fill="#daa584" stroke="#82673e" stroke-width="2"/>
